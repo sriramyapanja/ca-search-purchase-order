@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+data/.DS_Store
+
+# Python bytecode
+*.pyc
+**/__pycache__/
+
+# IDE project files
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
